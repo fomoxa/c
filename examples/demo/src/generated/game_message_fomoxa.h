@@ -3,8 +3,8 @@
 // source: src/models/game.h
 // model: GameMessage
 // fingerprint: sha256:dbcd2f06d48f87275cca2869e644de74952a0315102be142edc21f935481e4b9
-// fomoxac-version: 0.2.3
-// generated-at: 2026-11-11T02:08:52Z
+// fomoxac-version: 0.2.4
+// generated-at: 2026-12-24T09:05:17Z
 
 #pragma once
 

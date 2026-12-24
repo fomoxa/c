@@ -3,8 +3,8 @@
 // source: src/models/game.h
 // model: Vector3
 // fingerprint: sha256:fd25fca4a43946958854707e20754b4ae9ae5649400b3b805e8b5fbaf709bcf1
-// fomoxac-version: 0.2.3
-// generated-at: 2026-11-11T02:08:52Z
+// fomoxac-version: 0.2.4
+// generated-at: 2026-12-24T09:05:17Z
 
 #pragma once
 

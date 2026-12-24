@@ -4,8 +4,8 @@
 // model: PlayerInput
 // codec: input
 // fingerprint: sha256:0a2dc2c0a2f0630eb4e8944bd6e084fe4f33ed022128ea371f625027b996e2d8
-// fomoxac-version: 0.2.3
-// generated-at: 2026-11-11T02:08:52Z
+// fomoxac-version: 0.2.4
+// generated-at: 2026-12-24T09:05:17Z
 
 #pragma once
 
@@ -45,7 +45,7 @@ static inline bool PlayerInputInputCodec_encode(FomoxaWriter *writer, const stru
 // Fields this codec does not carry are left as they were, which is what lets one
 // model be split across several codecs.
 //
-// A field the stream ended before takes its zero value (RFC-0002 SS9.1); a field
+// In the outermost model, a field the stream ended before takes its zero value (RFC-0002 SS9.1); a field
 // the stream ended inside is an error. Bytes left over after the last field
 // belong to a newer writer's model and are ignored.
 //
@@ -59,8 +59,10 @@ static inline FomoxaDecodeError PlayerInputInputCodec_decode(FomoxaReader *reade
         if (!fomoxa_decode_error_ok(&error)) return error;
     }
     {
+        size_t outer = fomoxa_reader_enter_nested(reader);
         FomoxaDecodeError error = Vector3InputCodec_decode(reader, &value->direction);
         if (!fomoxa_decode_error_ok(&error)) return error;
+        fomoxa_reader_leave_nested(reader, outer);
     }
     if (fomoxa_reader_field_absent(reader)) {
         value->firing = false;

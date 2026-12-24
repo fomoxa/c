@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generator": "fomoxac 0.2.3",
+  "generator": "fomoxac 0.2.4",
   "schema_fingerprint": "sha256:a1b9a690f9d9af8e87a2b1d0ca740ca004430324d43debc276fd7b905d034fea",
   "sha256_of": "each file with its `// generated-at:` line emptied, so an unchanged schema keeps an unchanged digest",
   "sources": {
@@ -16,28 +16,28 @@
           "model": "GameMessage",
           "codec": "state",
           "fingerprint": "sha256:69961c52b532c9d9e02c8d08bd8eed4eaa99a42b2775629a30c945265c840a75",
-          "sha256": "a5765c7f88748e33a8ef16936600ac31e0a0c2946198d896b3053ffb06cc8582"
+          "sha256": "35119c7fe443c8d95811716c18676489d7bdc399e2a944a40708fcba8182ae6c"
         },
         {
           "path": "src/generated/player_input_input.h",
           "model": "PlayerInput",
           "codec": "input",
           "fingerprint": "sha256:0a2dc2c0a2f0630eb4e8944bd6e084fe4f33ed022128ea371f625027b996e2d8",
-          "sha256": "e894374b80d5c35b2ae525d58b5f13f1f4877e12cf8c750bf95882ccfbbcb7ed"
+          "sha256": "aa6145d2a72135e4a6575cec583da9682ef8d946f578e5119052ae1159c27dee"
         },
         {
           "path": "src/generated/vector3_state.h",
           "model": "Vector3",
           "codec": "state",
           "fingerprint": "sha256:2c72dc3072bc93dc0a8d465d6fa1a85e9cda0462239b79f35659241717d0726e",
-          "sha256": "e6db22d197e708308814069d0b274b6861391bcdba75b1e5f713a86e7adc870c"
+          "sha256": "4346c387c0fdb381a1a13806f26bc71fb225298f80dfc4240d39f11420e88f96"
         },
         {
           "path": "src/generated/vector3_input.h",
           "model": "Vector3",
           "codec": "input",
           "fingerprint": "sha256:d8db83948ac10efe05fba3b62b874dc7bb9db392a50c88728d74210110440d96",
-          "sha256": "c2fef6273b3073de0d8cbf8b31080f678e4597214624c5fa22b3dc3e85dd4371"
+          "sha256": "a7fa847ef2cc8e610b831b553e97aaa75a9cb1a75f16b4ea178462443bedb5d8"
         }
       ]
     }
@@ -46,17 +46,17 @@
     {
       "path": "src/generated/runtime.h",
       "kind": "runtime",
-      "sha256": "879076f6902bc0be0ca3b47c7ff20394e57659cb93ae50a713bc6fa1cf8b426e"
+      "sha256": "6f7fb0a5c975636baa97cdf8e47a3efa5492bf11a1cab57f48b4943a9543c259"
     },
     {
       "path": "src/generated/arrays.h",
       "kind": "arrays",
-      "sha256": "fb606938b43ea8a08873c02aeab4963f430120339d1d0acfd27c854078f13fe8"
+      "sha256": "57b8fc7e0f7a9b0fc7d44403a0fd3841df07d1774900cdda182c9b5d8cd0858e"
     },
     {
       "path": "src/generated/handshake.h",
       "kind": "handshake",
-      "sha256": "0b1329035ce1ad361f2d7d08ea7251af0b51a5512463d5c2da5055d106f99e78"
+      "sha256": "dcfd967f84cab7fc2b11744b39ebb2e40664506491f78d715667ffad87229ca8"
     }
   ]
 }
